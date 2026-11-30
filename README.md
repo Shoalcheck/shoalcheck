@@ -1,6 +1,6 @@
 # Shoalcheck — releases
 
-Newest release: [v0.3.0](../../releases/tag/v0.3.0), 2026-11-26.
+Newest release: [v0.4.0](../../releases/tag/v0.4.0), 2026-11-30.
 
 Shoalcheck reads a Kubernetes cluster read-only from your machine and tells you what stops the next change —
 a node that cannot be drained, workloads with nowhere to go if a zone fails, what blocks the next upgrade. With a
